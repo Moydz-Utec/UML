@@ -18,10 +18,10 @@ Este repositorio contiene la solución de análisis y diseño orientada a objeto
 ```text
 ├── README.md                                      # Documentación general del proyecto (este archivo)
 ├── docs/
-│   ├── Caso_3_Diseno_Solucion_Gestion_Objetos_Perdidos.pdf # Documento final de entrega en PDF
+│   ├── Parcial.pdf # Documento final de entrega en PDF
 │   └── diagramas/                                 # Exportaciones de los diagramas para visualización rápida
 │       ├── 01_diagrama_casos_uso.png
 │       ├── 02_diagrama_actividades.png
 │       └── 03_diagrama_clases.png
 └── model/
-    └── Sistema_Gestion_Objetos_Perdidos.mdj       # Archivo fuente en StarUML v5
+    └── parcial.mdj       # Archivo fuente en StarUML v5
